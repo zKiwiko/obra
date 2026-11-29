@@ -101,6 +101,7 @@ new_subcommand_from_params :: proc(
 	}
 
 	subcmd = new(Command)
+	subcmd.parent = parent
 	subcmd.use = use
 	subcmd.short = short
 	subcmd.long = long
